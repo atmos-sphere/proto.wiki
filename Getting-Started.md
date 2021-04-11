@@ -9,7 +9,9 @@
 
 The dev workflow is really simple:
 
-1. 
+1. Clone the repo: `git clone git@github.com:/atmos-sphere/proto.git`
+2. Install dependencies: `yarn install`
+3. Run the development server: `yarn dev`
 
 ## Running Tests
 
